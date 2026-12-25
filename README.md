@@ -2,6 +2,15 @@
 
 Ứng dụng ghi chú cơ bản dành cho Android (Kotlin + Jetpack Compose + Material 3) với tính năng **hiển thị trên màn hình khóa**, **bảng thông báo**, và **đánh tích hoàn thành trực tiếp khi kéo thanh thông báo xuống**.
 
+## Tải APK cài đặt trực tiếp
+
+👉 **[Tải LockNote-v1.0.0-debug.apk](https://github.com/Marshadow95/LockNote/raw/releases/LockNote-v1.0.0-debug.apk)** *(Android 7.0 – 15, ~16 MB)*
+
+1. Mở link trên bằng điện thoại Android để tải file `.apk`.
+2. Mở file vừa tải → bật cho phép **Cài đặt ứng dụng không rõ nguồn gốc** nếu được hỏi → bấm **Cài đặt**.
+3. Nếu Play Protect hiện cảnh báo (bình thường với APK tự build/debug) → chọn **Chi tiết khác → Vẫn cài đặt**.
+4. Mở **LockNote** và cấp quyền **Thông báo**.
+
 ## Tính năng chính
 
 - **Ghi chú & Checklist cơ bản**: Tạo, sửa, xóa, hoàn tác (Undo), tìm kiếm, lọc theo *Tất cả / Đang ghim / Chưa xong / Đã xong*, phân loại mức ưu tiên (*Thường / Quan trọng / Gấp*).
