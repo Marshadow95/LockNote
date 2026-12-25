@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Note card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,26 L70,26 Q76,26 76,32 L76,76 Q76,82 70,82 L34,82 Q28,82 28,76 L28,32 Q28,26 34,26 Z" />
+    <!-- Top lock arch accent -->
+    <path
+        android:fillColor="#93C5FD"
+        android:pathData="M36,26 L70,26 Q76,26 76,32 L76,38 L28,38 L28,32 Q28,26 34,26 Z" />
+    <!-- Checkmark 1 -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M38,49 L41.5,52.5 L47,46.5 L49,48.5 L41.5,56.5 L36,51 Z" />
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M52,50 L68,50 Q69.5,50 69.5,51.5 Q69.5,53 68,53 L52,53 Q50.5,53 50.5,51.5 Q50.5,50 52,50 Z" />
+    <!-- Checkmark 2 (unchecked circle) -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M42.5,61 A4.5,4.5 0 1,0 42.5,70 A4.5,4.5 0 1,0 42.5,61 Z M42.5,63 A2.5,2.5 0 1,1 42.5,68 A2.5,2.5 0 1,1 42.5,63 Z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M52,64 L64,64 Q65.5,64 65.5,65.5 Q65.5,67 64,67 L52,67 Q50.5,67 50.5,65.5 Q50.5,64 52,64 Z" />
+    <!-- Pin badge -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M74,23 A9,9 0 1,0 74,41 A9,9 0 1,0 74,23 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71.5,27.5 L76.5,27.5 L76.5,29.5 L75,30.5 L75,33.5 L76.5,35 L74.7,35 L74.7,38 L73.3,38 L73.3,35 L71.5,35 L73,33.5 L73,30.5 L71.5,29.5 Z" />
+</vector>

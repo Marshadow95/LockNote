@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="notif_text_primary">#181C24</color>
+    <color name="notif_text_secondary">#5B6577</color>
+    <color name="notif_text_done">#8A94A6</color>
+    <color name="notif_accent">#2563EB</color>
+    <color name="notif_accent_soft">#EBF2FF</color>
+    <color name="notif_success">#16A34A</color>
+    <color name="notif_row_divider">#14181C24</color>
+    <color name="notif_chip_bg">#10181C24</color>
+    <color name="notif_priority_high">#EA580C</color>
+    <color name="notif_priority_urgent">#DC2626</color>
+    <color name="notif_progress_track">#222563EB</color>
+    <color name="brand_primary">#2563EB</color>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LockNote</string>
+    <string name="notif_channel_name">Ghi chú màn hình khóa</string>
+    <string name="notif_channel_desc">Hiển thị ghi chú và danh sách việc cần làm trên màn hình khóa &amp; thanh thông báo để đánh tích nhanh.</string>
+    <string name="notif_quick_add_label">Thêm nhanh</string>
+    <string name="notif_quick_add_hint">Nhập việc cần làm mới...</string>
+    <string name="notif_action_done">Hoàn thành</string>
+    <string name="notif_action_undo">Hoàn tác</string>
+    <string name="notif_action_unpin">Bỏ ghim</string>
+</resources>
